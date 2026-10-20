@@ -1,0 +1,8 @@
+# data is not redistributed -- see README "Dataset"
+data/
+reports/
+reports-real/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
